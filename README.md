@@ -38,14 +38,5 @@ npm run preview
 - `vite.config.ts` — Vite configuration
 
 
-## Development Tips
-
-- If you see a missing package error after edits, run:
-
-```powershell
-npm install
-```
-
-- To clean and reinstall dependencies:
 
 ```powershell
